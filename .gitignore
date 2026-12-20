@@ -1,0 +1,15 @@
+**/work/
+**/__pycache__/
+*.py[co]
+*.blend[0-9]*
+*.log
+*.tmp
+*.bak
+**/master/*_4K*.mp4
+*.mov
+*.exr
+*.tif
+.env
+.env.*
+.DS_Store
+Thumbs.db
