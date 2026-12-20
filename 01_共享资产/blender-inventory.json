@@ -1,0 +1,310 @@
+[
+  {
+    "file": "02_短片/A_诱饵/project/FETCH_Film.blend",
+    "objects": 1824,
+    "mesh_count": 892,
+    "materials": 72,
+    "actions": 352,
+    "images": [
+      "07 • osteoderm / pigment reference",
+      "Firing plate | oxidized aluminium",
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "FETCH  //  Freight 7"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES"
+  },
+  {
+    "file": "02_短片/A_诱饵/project/FETCH_glove03.blend",
+    "objects": 666,
+    "mesh_count": 357,
+    "materials": 47,
+    "actions": 67,
+    "images": [
+      "Firing plate | oxidized aluminium",
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "FETCH  //  Freight 7"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES"
+  },
+  {
+    "file": "02_短片/A_诱饵/project/FETCH_master01.blend",
+    "objects": 1824,
+    "mesh_count": 892,
+    "materials": 72,
+    "actions": 352,
+    "images": [
+      "07 • osteoderm / pigment reference",
+      "Firing plate | oxidized aluminium",
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "FETCH  //  Freight 7"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES"
+  },
+  {
+    "file": "02_短片/A_诱饵/project/FETCH_pre_release.blend",
+    "objects": 1625,
+    "mesh_count": 738,
+    "materials": 69,
+    "actions": 233,
+    "images": [
+      "07 • osteoderm / pigment reference",
+      "Firing plate | oxidized aluminium",
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "FETCH  //  Freight 7"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES",
+    "collections": [
+      "00 • Lens",
+      "01 • Foundry finishes",
+      "02 • Modules",
+      "03 • Junction",
+      "04 • Cargo",
+      "05 • Spill & practicals",
+      "06 • Working gear / beacon 31",
+      "07 • Gauntlet",
+      "08 • Performance",
+      "09 • Reverse reveal",
+      "10 • Eidolon / study A",
+      "11 • Vapour and spall"
+    ]
+  },
+  {
+    "file": "02_短片/A_诱饵/project/FETCH_Release.blend",
+    "objects": 1824,
+    "mesh_count": 892,
+    "materials": 72,
+    "actions": 352,
+    "images": [
+      "07 • osteoderm / pigment reference",
+      "Firing plate | oxidized aluminium",
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "FETCH  //  Freight 7"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 234,
+    "engine": "CYCLES",
+    "collections": [
+      "00 • Lens",
+      "01 • Foundry finishes",
+      "02 • Modules",
+      "03 • Junction",
+      "04 • Cargo",
+      "05 • Spill & practicals",
+      "06 • Working gear / beacon 31",
+      "07 • Gauntlet",
+      "08 • Performance",
+      "09 • Reverse reveal",
+      "10 • Eidolon / study A",
+      "11 • Vapour and spall",
+      "12 • Wet surface / film"
+    ]
+  },
+  {
+    "file": "02_短片/A_诱饵/project/FETCH_study03.blend",
+    "objects": 740,
+    "mesh_count": 370,
+    "materials": 39,
+    "actions": 130,
+    "images": [
+      "07 • osteoderm / pigment reference",
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "FETCH  //  Freight 7"
+    ],
+    "camera": "POV",
+    "first": 101,
+    "last": 128,
+    "engine": "CYCLES"
+  },
+  {
+    "file": "02_短片/A_诱饵/project/FETCH_v01.blend",
+    "objects": 1047,
+    "mesh_count": 525,
+    "materials": 46,
+    "actions": 104,
+    "images": [
+      "Firing plate | oxidized aluminium",
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "FETCH  //  Freight 7"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES"
+  },
+  {
+    "file": "02_短片/A_诱饵/project/FETCH_v02.blend",
+    "objects": 1203,
+    "mesh_count": 629,
+    "materials": 49,
+    "actions": 95,
+    "images": [
+      "Chitin / lines of growth",
+      "Firing plate | oxidized aluminium",
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "FETCH  //  Freight 7"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES"
+  },
+  {
+    "file": "02_短片/A_诱饵/project/FETCH_v02B.blend",
+    "objects": 1213,
+    "mesh_count": 639,
+    "materials": 49,
+    "actions": 95,
+    "images": [
+      "Chitin / lines of growth",
+      "Firing plate | oxidized aluminium",
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "FETCH  //  Freight 7"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES"
+  },
+  {
+    "file": "02_短片/A_诱饵/project/FETCH_v03.blend",
+    "objects": 1625,
+    "mesh_count": 738,
+    "materials": 69,
+    "actions": 233,
+    "images": [
+      "07 • osteoderm / pigment reference",
+      "Firing plate | oxidized aluminium",
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "FETCH  //  Freight 7"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES"
+  },
+  {
+    "file": "02_短片/D_灯别灭/project/KEEP_IT_ON_previs.blend",
+    "objects": 733,
+    "mesh_count": 409,
+    "materials": 58,
+    "actions": 17,
+    "images": [
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "KEEP IT ON    /    Night watch"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES"
+  },
+  {
+    "file": "02_短片/D_灯别灭/project/KEEP_IT_ON_Release.blend",
+    "objects": 737,
+    "mesh_count": 413,
+    "materials": 59,
+    "actions": 21,
+    "images": [
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "KEEP IT ON    /    Night watch"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES",
+    "collections": [
+      "00 • Lens",
+      "03 • Junction",
+      "04 • Cargo",
+      "05 • Spill & practicals",
+      "07 • Gauntlet",
+      "09 • Reverse reveal",
+      "12 • Wet surface / film",
+      "13 • Night watch / single source",
+      "14 • Suture / caudal process",
+      "15 • Suture / left manus",
+      "16 • Inspector / F11",
+      "17 • Redress / bulkhead and services",
+      "18 • Suture / deglutition"
+    ]
+  },
+  {
+    "file": "02_短片/D_灯别灭/project/KEEP_IT_ON_stage.blend",
+    "objects": 733,
+    "mesh_count": 409,
+    "materials": 57,
+    "actions": 17,
+    "images": [
+      "SUTURE | dermis • frontal projection"
+    ],
+    "external": [],
+    "missing": [],
+    "scenes": [
+      "KEEP IT ON    /    Night watch"
+    ],
+    "camera": "POV",
+    "first": 1,
+    "last": 240,
+    "engine": "CYCLES"
+  }
+]
