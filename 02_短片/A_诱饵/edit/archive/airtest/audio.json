@@ -1,0 +1,43 @@
+{
+  "rate": 48000,
+  "samples": 480000,
+  "measured": {
+    "input_i": -16.0,
+    "input_tp": -2.28,
+    "input_lra": 3.6,
+    "input_thresh": -26.63
+  },
+  "before": {
+    "input_i": -15.24,
+    "input_tp": -1.52,
+    "input_lra": 3.6,
+    "input_thresh": -25.87
+  },
+  "gain_db": -0.7599999999999998,
+  "stereo_correlation": 0.6704050688367907,
+  "deck_contact_frames": [
+    99.32,
+    100.9,
+    103.27,
+    105.77,
+    111.26,
+    112.45,
+    114.43,
+    118.92
+  ],
+  "silence_from_sample": 468000,
+  "chirps": [
+    79,
+    86,
+    101,
+    108,
+    124,
+    131,
+    146,
+    154,
+    168,
+    175,
+    190,
+    197
+  ]
+}
