@@ -1,0 +1,52 @@
+{
+  "file": "FETCH_4K.mp4",
+  "bytes": 165569617,
+  "sha256": "1afb567715d9a649281da6e0c36921193f86ec45e09a85b3081bdec95f74ba0a",
+  "loudness": {
+    "integrated": -16.05,
+    "peak": -2.42,
+    "range": 3.6
+  },
+  "picture": {
+    "frames": 240,
+    "distinct_visible": 234,
+    "black": [
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ],
+    "first_pts": 0.0,
+    "last_pts": 9.958333,
+    "minimum_average_luma": 16.903,
+    "largest_motion": {
+      "frame": 155,
+      "seconds": 6.416666666666667,
+      "luma_255": 78.512,
+      "change_255": 46.344,
+      "brightest_code": 237
+    },
+    "smallest_motion": {
+      "frame": 139,
+      "seconds": 5.75,
+      "luma_255": 38.332,
+      "change_255": 3.928,
+      "brightest_code": 239
+    }
+  },
+  "stereo": {
+    "played_samples": 480000,
+    "correlation": [
+      0.9995512735284678,
+      0.9996145952136815
+    ],
+    "snr_db": [
+      30.43,
+      31.09
+    ],
+    "postcut_peak_db": -124.576
+  },
+  "passed": true
+}

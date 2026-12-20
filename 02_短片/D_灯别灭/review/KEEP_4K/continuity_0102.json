@@ -1,0 +1,307 @@
+[
+  {
+    "frame": 102,
+    "luma": 20.3522,
+    "max": 218
+  },
+  {
+    "frame": 103,
+    "luma": 20.6483,
+    "max": 221,
+    "mean_change": 5.224,
+    "motion_p95": 6.02400016784668,
+    "flow_residual": 3.32,
+    "flow_peak": 15.0,
+    "lightstep": 0.296
+  },
+  {
+    "frame": 104,
+    "luma": 20.8598,
+    "max": 224,
+    "mean_change": 4.075,
+    "motion_p95": 2.3940000534057617,
+    "flow_residual": 2.78,
+    "flow_peak": 12.0,
+    "lightstep": 0.212
+  },
+  {
+    "frame": 105,
+    "luma": 21.0313,
+    "max": 225,
+    "mean_change": 4.459,
+    "motion_p95": 2.7829999923706055,
+    "flow_residual": 2.519,
+    "flow_peak": 13.0,
+    "lightstep": 0.171
+  },
+  {
+    "frame": 106,
+    "luma": 21.205,
+    "max": 227,
+    "mean_change": 3.811,
+    "motion_p95": 2.2899999618530273,
+    "flow_residual": 2.258,
+    "flow_peak": 11.0,
+    "lightstep": 0.174
+  },
+  {
+    "frame": 107,
+    "luma": 21.4907,
+    "max": 228,
+    "mean_change": 3.0,
+    "motion_p95": 1.7209999561309814,
+    "flow_residual": 2.346,
+    "flow_peak": 11.0,
+    "lightstep": 0.286
+  },
+  {
+    "frame": 108,
+    "luma": 21.8552,
+    "max": 228,
+    "mean_change": 2.435,
+    "motion_p95": 3.0139999389648438,
+    "flow_residual": 2.898,
+    "flow_peak": 14.0,
+    "lightstep": 0.365
+  },
+  {
+    "frame": 109,
+    "luma": 22.2423,
+    "max": 228,
+    "mean_change": 2.473,
+    "motion_p95": 4.578000068664551,
+    "flow_residual": 3.088,
+    "flow_peak": 14.0,
+    "lightstep": 0.387
+  },
+  {
+    "frame": 110,
+    "luma": 22.5904,
+    "max": 227,
+    "mean_change": 2.94,
+    "motion_p95": 4.785999774932861,
+    "flow_residual": 3.081,
+    "flow_peak": 14.0,
+    "lightstep": 0.348
+  },
+  {
+    "frame": 111,
+    "luma": 22.8486,
+    "max": 228,
+    "mean_change": 3.481,
+    "motion_p95": 4.482999801635742,
+    "flow_residual": 2.735,
+    "flow_peak": 12.0,
+    "lightstep": 0.258
+  },
+  {
+    "frame": 112,
+    "luma": 22.9725,
+    "max": 226,
+    "mean_change": 3.316,
+    "motion_p95": 1.687999963760376,
+    "flow_residual": 2.177,
+    "flow_peak": 9.0,
+    "lightstep": 0.124
+  },
+  {
+    "frame": 113,
+    "luma": 23.0311,
+    "max": 227,
+    "mean_change": 2.263,
+    "motion_p95": 1.465999960899353,
+    "flow_residual": 1.915,
+    "flow_peak": 9.0,
+    "lightstep": 0.059
+  },
+  {
+    "frame": 114,
+    "luma": 23.0572,
+    "max": 224,
+    "mean_change": 1.868,
+    "motion_p95": 0.8100000023841858,
+    "flow_residual": 1.628,
+    "flow_peak": 8.0,
+    "lightstep": 0.026
+  },
+  {
+    "frame": 115,
+    "luma": 22.9171,
+    "max": 224,
+    "mean_change": 3.279,
+    "motion_p95": 1.1970000267028809,
+    "flow_residual": 2.363,
+    "flow_peak": 10.0,
+    "lightstep": -0.14
+  },
+  {
+    "frame": 116,
+    "luma": 22.6293,
+    "max": 221,
+    "mean_change": 4.402,
+    "motion_p95": 1.8860000371932983,
+    "flow_residual": 3.167,
+    "flow_peak": 13.0,
+    "lightstep": -0.288
+  },
+  {
+    "frame": 117,
+    "luma": 22.2118,
+    "max": 219,
+    "mean_change": 4.478,
+    "motion_p95": 3.122999906539917,
+    "flow_residual": 3.893,
+    "flow_peak": 16.0,
+    "lightstep": -0.418
+  },
+  {
+    "frame": 118,
+    "luma": 21.7274,
+    "max": 216,
+    "mean_change": 4.12,
+    "motion_p95": 3.6730000972747803,
+    "flow_residual": 4.222,
+    "flow_peak": 18.0,
+    "lightstep": -0.484
+  },
+  {
+    "frame": 119,
+    "luma": 21.2289,
+    "max": 212,
+    "mean_change": 4.047,
+    "motion_p95": 3.5299999713897705,
+    "flow_residual": 4.463,
+    "flow_peak": 19.0,
+    "lightstep": -0.499
+  },
+  {
+    "frame": 120,
+    "luma": 20.8052,
+    "max": 208,
+    "mean_change": 3.773,
+    "motion_p95": 2.5510001182556152,
+    "flow_residual": 4.159,
+    "flow_peak": 17.0,
+    "lightstep": -0.424
+  },
+  {
+    "frame": 121,
+    "luma": 20.4787,
+    "max": 211,
+    "mean_change": 3.236,
+    "motion_p95": 2.114000082015991,
+    "flow_residual": 3.236,
+    "flow_peak": 13.0,
+    "lightstep": -0.326
+  },
+  {
+    "frame": 122,
+    "luma": 20.3269,
+    "max": 217,
+    "mean_change": 3.25,
+    "motion_p95": 2.1600000858306885,
+    "flow_residual": 1.587,
+    "flow_peak": 8.0,
+    "lightstep": -0.152
+  },
+  {
+    "frame": 123,
+    "luma": 20.3374,
+    "max": 226,
+    "mean_change": 6.142,
+    "motion_p95": 5.622000217437744,
+    "flow_residual": 2.841,
+    "flow_peak": 12.0,
+    "lightstep": 0.011
+  },
+  {
+    "frame": 124,
+    "luma": 20.2718,
+    "max": 216,
+    "mean_change": 8.3,
+    "motion_p95": 10.904999732971191,
+    "flow_residual": 4.69,
+    "flow_peak": 20.0,
+    "lightstep": -0.066
+  },
+  {
+    "frame": 125,
+    "luma": 20.1701,
+    "max": 213,
+    "mean_change": 9.808,
+    "motion_p95": 15.154999732971191,
+    "flow_residual": 5.703,
+    "flow_peak": 24.0,
+    "lightstep": -0.102
+  },
+  {
+    "frame": 126,
+    "luma": 20.1596,
+    "max": 219,
+    "mean_change": 10.361,
+    "motion_p95": 17.92300033569336,
+    "flow_residual": 6.483,
+    "flow_peak": 28.0,
+    "lightstep": -0.01
+  },
+  {
+    "frame": 127,
+    "luma": 20.2418,
+    "max": 225,
+    "mean_change": 10.641,
+    "motion_p95": 19.591999053955078,
+    "flow_residual": 6.546,
+    "flow_peak": 28.0,
+    "lightstep": 0.082
+  },
+  {
+    "frame": 128,
+    "luma": 20.5872,
+    "max": 229,
+    "mean_change": 11.041,
+    "motion_p95": 19.73900032043457,
+    "flow_residual": 6.452,
+    "flow_peak": 28.0,
+    "lightstep": 0.345
+  },
+  {
+    "frame": 129,
+    "luma": 21.1689,
+    "max": 229,
+    "mean_change": 11.422,
+    "motion_p95": 18.55699920654297,
+    "flow_residual": 6.178,
+    "flow_peak": 26.0,
+    "lightstep": 0.582
+  },
+  {
+    "frame": 130,
+    "luma": 22.1527,
+    "max": 229,
+    "mean_change": 11.734,
+    "motion_p95": 18.39299964904785,
+    "flow_residual": 6.731,
+    "flow_peak": 29.0,
+    "lightstep": 0.984
+  },
+  {
+    "frame": 131,
+    "luma": 23.4859,
+    "max": 232,
+    "mean_change": 12.352,
+    "motion_p95": 20.031999588012695,
+    "flow_residual": 7.821,
+    "flow_peak": 33.0,
+    "lightstep": 1.333
+  },
+  {
+    "frame": 132,
+    "luma": 25.4169,
+    "max": 234,
+    "mean_change": 13.696,
+    "motion_p95": 21.36400032043457,
+    "flow_residual": 11.815,
+    "flow_peak": 50.0,
+    "lightstep": 1.931
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "frame": 51,
+    "avg": 70.17,
+    "bright": 241.5,
+    "fine_detail": 5.431,
+    "change": null
+  },
+  {
+    "frame": 52,
+    "avg": 68.6,
+    "bright": 237.01,
+    "fine_detail": 6.166,
+    "change": 19.02
+  },
+  {
+    "frame": 53,
+    "avg": 68.81,
+    "bright": 240.5,
+    "fine_detail": 4.244,
+    "change": 22.58
+  },
+  {
+    "frame": 54,
+    "avg": 62.85,
+    "bright": 240.01,
+    "fine_detail": 5.523,
+    "change": 20.79
+  },
+  {
+    "frame": 55,
+    "avg": 61.23,
+    "bright": 231.6,
+    "fine_detail": 4.695,
+    "change": 20.95
+  },
+  {
+    "frame": 56,
+    "avg": 59.1,
+    "bright": 230.34,
+    "fine_detail": 4.707,
+    "change": 21.22
+  },
+  {
+    "frame": 57,
+    "avg": 56.76,
+    "bright": 234.41,
+    "fine_detail": 4.281,
+    "change": 21.37
+  },
+  {
+    "frame": 58,
+    "avg": 53.54,
+    "bright": 232.12,
+    "fine_detail": 4.818,
+    "change": 20.48
+  },
+  {
+    "frame": 59,
+    "avg": 51.64,
+    "bright": 224.94,
+    "fine_detail": 5.591,
+    "change": 14.95
+  },
+  {
+    "frame": 60,
+    "avg": 50.54,
+    "bright": 226.4,
+    "fine_detail": 5.062,
+    "change": 10.16
+  },
+  {
+    "frame": 61,
+    "avg": 52.26,
+    "bright": 224.36,
+    "fine_detail": 4.339,
+    "change": 15.18
+  },
+  {
+    "frame": 62,
+    "avg": 55.08,
+    "bright": 212.75,
+    "fine_detail": 4.559,
+    "change": 16.34
+  },
+  {
+    "frame": 63,
+    "avg": 55.91,
+    "bright": 211.63,
+    "fine_detail": 4.841,
+    "change": 14.33
+  },
+  {
+    "frame": 64,
+    "avg": 56.85,
+    "bright": 210.9,
+    "fine_detail": 5.325,
+    "change": 13.54
+  },
+  {
+    "frame": 65,
+    "avg": 58.03,
+    "bright": 215.9,
+    "fine_detail": 5.585,
+    "change": 13.63
+  },
+  {
+    "frame": 66,
+    "avg": 59.64,
+    "bright": 217.94,
+    "fine_detail": 5.493,
+    "change": 13.67
+  },
+  {
+    "frame": 67,
+    "avg": 62.74,
+    "bright": 226.64,
+    "fine_detail": 4.753,
+    "change": 15.38
+  },
+  {
+    "frame": 68,
+    "avg": 63.03,
+    "bright": 233.2,
+    "fine_detail": 3.609,
+    "change": 17.65
+  },
+  {
+    "frame": 69,
+    "avg": 61.89,
+    "bright": 232.68,
+    "fine_detail": 3.624,
+    "change": 18.4
+  },
+  {
+    "frame": 70,
+    "avg": 60.97,
+    "bright": 233.35,
+    "fine_detail": 3.756,
+    "change": 16.1
+  },
+  {
+    "frame": 71,
+    "avg": 60.41,
+    "bright": 232.51,
+    "fine_detail": 3.884,
+    "change": 15.91
+  },
+  {
+    "frame": 72,
+    "avg": 60.22,
+    "bright": 232.94,
+    "fine_detail": 3.885,
+    "change": 14.3
+  }
+]

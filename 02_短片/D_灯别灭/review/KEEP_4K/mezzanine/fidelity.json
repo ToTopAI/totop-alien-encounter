@@ -1,0 +1,11 @@
+{
+  "file": "KEEP_IT_ON_4K_ProRes422HQ.mov",
+  "sha256": "b5bd9b5b6bc17c03a313db0a7d5223018e763e19785fb583af50d36b2c59242e",
+  "frames": 240,
+  "active": 198,
+  "ssim_y": 0.999172,
+  "min_ssim_y": 0.998461,
+  "lowest_ssim_frame": 211,
+  "psnr_y": 59.267,
+  "worst_error_frame": 211
+}

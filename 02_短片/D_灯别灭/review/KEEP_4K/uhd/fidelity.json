@@ -1,0 +1,11 @@
+{
+  "file": "KEEP_IT_ON_4K.mp4",
+  "sha256": "2b706d4ffce9341b08a48da26106c729476e05053688bf244680910ecde9ded3",
+  "frames": 240,
+  "active": 198,
+  "ssim_y": 0.989634,
+  "min_ssim_y": 0.987198,
+  "lowest_ssim_frame": 212,
+  "psnr_y": 48.629,
+  "worst_error_frame": 212
+}

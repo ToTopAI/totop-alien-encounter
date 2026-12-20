@@ -1,0 +1,11 @@
+{
+  "file": "FETCH_4K.mp4",
+  "sha256": "1afb567715d9a649281da6e0c36921193f86ec45e09a85b3081bdec95f74ba0a",
+  "frames": 240,
+  "active": 234,
+  "ssim_y": 0.982669,
+  "min_ssim_y": 0.975264,
+  "lowest_ssim_frame": 79,
+  "psnr_y": 46.296,
+  "worst_error_frame": 104
+}

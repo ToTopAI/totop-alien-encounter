@@ -1,0 +1,88 @@
+{
+  "file": "KEEP_IT_ON_4K_ProRes422HQ.mov",
+  "bytes": 685688946,
+  "sha256": "b5bd9b5b6bc17c03a313db0a7d5223018e763e19785fb583af50d36b2c59242e",
+  "loudness": {
+    "integrated": -16.19,
+    "peak": -2.0,
+    "range": 12.6
+  },
+  "picture": {
+    "frames": 240,
+    "distinct_visible": 198,
+    "black": [
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ],
+    "first_pts": 0.0,
+    "last_pts": 9.958333,
+    "minimum_average_luma": 0.803,
+    "largest_motion": {
+      "frame": 211,
+      "seconds": 8.75,
+      "luma_255": 28.004,
+      "change_255": 28.004,
+      "brightest_code": 934
+    },
+    "smallest_motion": {
+      "frame": 167,
+      "seconds": 6.916666666666667,
+      "luma_255": 0.803,
+      "change_255": 0.129,
+      "brightest_code": 139
+    }
+  },
+  "stereo": {
+    "played_samples": 480000,
+    "correlation": [
+      1.0,
+      1.0
+    ],
+    "snr_db": [
+      130.0,
+      130.0
+    ],
+    "postcut_peak_db": -180.0
+  },
+  "passed": true
+}

@@ -1,0 +1,88 @@
+{
+  "file": "KEEP_IT_ON_4K.mp4",
+  "bytes": 71986507,
+  "sha256": "2b706d4ffce9341b08a48da26106c729476e05053688bf244680910ecde9ded3",
+  "loudness": {
+    "integrated": -16.17,
+    "peak": -2.0,
+    "range": 12.7
+  },
+  "picture": {
+    "frames": 240,
+    "distinct_visible": 198,
+    "black": [
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ],
+    "first_pts": 0.0,
+    "last_pts": 9.958333,
+    "minimum_average_luma": 1.127,
+    "largest_motion": {
+      "frame": 211,
+      "seconds": 8.75,
+      "luma_255": 27.984,
+      "change_255": 27.984,
+      "brightest_code": 238
+    },
+    "smallest_motion": {
+      "frame": 167,
+      "seconds": 6.916666666666667,
+      "luma_255": 1.137,
+      "change_255": 0.079,
+      "brightest_code": 34
+    }
+  },
+  "stereo": {
+    "played_samples": 480000,
+    "correlation": [
+      0.9997527198836231,
+      0.9997455244987531
+    ],
+    "snr_db": [
+      33.01,
+      32.89
+    ],
+    "postcut_peak_db": -180.0
+  },
+  "passed": true
+}

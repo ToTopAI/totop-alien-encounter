@@ -1,0 +1,11 @@
+{
+  "file": "KEEP_IT_ON_1080x1920.mp4",
+  "sha256": "f58fa6980a857a7270d3c0cad37da9defe3caffd4fc1c65a5537d4a0fdffc8ed",
+  "frames": 240,
+  "active": 198,
+  "ssim_y": 0.991441,
+  "min_ssim_y": 0.987832,
+  "lowest_ssim_frame": 214,
+  "psnr_y": 48.225,
+  "worst_error_frame": 214
+}

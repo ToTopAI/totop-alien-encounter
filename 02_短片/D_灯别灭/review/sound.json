@@ -1,0 +1,42 @@
+{
+  "rate": 48000,
+  "samples": 480000,
+  "drive": 2.32,
+  "measured": {
+    "input_i": -16.19,
+    "input_tp": -2.0,
+    "input_lra": 12.6,
+    "input_thresh": -27.3
+  },
+  "before": {
+    "input_i": -15.34,
+    "input_tp": -1.16,
+    "input_lra": 12.6,
+    "input_thresh": -26.45
+  },
+  "gain_db": -0.8400000000000001,
+  "stereo_correlation": 0.9112809870260986,
+  "switch_frames": [
+    179,
+    190
+  ],
+  "palmslap": 198,
+  "restore": 211,
+  "vocal": 212.15,
+  "boots": [
+    4,
+    17.25,
+    30.5,
+    43.75,
+    57,
+    70.25,
+    83.45,
+    96,
+    124,
+    136.4,
+    149.75,
+    163,
+    175.44
+  ],
+  "silence": 235
+}

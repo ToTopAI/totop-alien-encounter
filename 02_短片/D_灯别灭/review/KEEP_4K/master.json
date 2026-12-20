@@ -1,0 +1,53 @@
+{
+  "english_title": "KEEP IT ON",
+  "fps": 24,
+  "duration_s": 10,
+  "frames": 240,
+  "active": 198,
+  "source_scene_sha256": "c38c4bbf97cd04ba3bf368cf62ba325469ceb96025f0a40e790070ddd3c189d6",
+  "negative_summary": "b6c00034ae40e1ea4f7dce7e5c9192d398173b5b3271a38e3acc9803dd4c62ec",
+  "films": [
+    {
+      "role": "phone",
+      "path": "master/KEEP_IT_ON_1080x1920.mp4",
+      "bytes": 20047584,
+      "sha256": "f58fa6980a857a7270d3c0cad37da9defe3caffd4fc1c65a5537d4a0fdffc8ed",
+      "lufs": -16.17,
+      "true_peak": -2.0,
+      "ssim_y": 0.991441,
+      "psnr_y": 48.225
+    },
+    {
+      "role": "uhd",
+      "path": "master/KEEP_IT_ON_4K.mp4",
+      "bytes": 71986507,
+      "sha256": "2b706d4ffce9341b08a48da26106c729476e05053688bf244680910ecde9ded3",
+      "lufs": -16.17,
+      "true_peak": -2.0,
+      "ssim_y": 0.989634,
+      "psnr_y": 48.629
+    },
+    {
+      "role": "mezzanine",
+      "path": "master/KEEP_IT_ON_4K_ProRes422HQ.mov",
+      "bytes": 685688946,
+      "sha256": "b5bd9b5b6bc17c03a313db0a7d5223018e763e19785fb583af50d36b2c59242e",
+      "lufs": -16.19,
+      "true_peak": -2.0,
+      "ssim_y": 0.999172,
+      "psnr_y": 59.267
+    }
+  ],
+  "stills": [
+    {
+      "source_frame": 23,
+      "path": "master/封面/KEEP_IT_ON_Cargo_07.jpg",
+      "sha256": "0f1ca6188f2e447503dd9f1a2d5933cb6e2e973a6021a894a46cb7333c2fd397"
+    },
+    {
+      "source_frame": 137,
+      "path": "master/封面/KEEP_IT_ON_Doorway.jpg",
+      "sha256": "8b80de72a246f32d254ad822a36cf56b082d9ab811176d3351fc3a501556bfd7"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "file": "FETCH_1080x1920.mp4",
+  "sha256": "0462b725b97073b7f54de1d8318c8cf31c20a44d3ccccf8f279b7319df9e35ac",
+  "frames": 240,
+  "active": 234,
+  "ssim_y": 0.985401,
+  "min_ssim_y": 0.978721,
+  "lowest_ssim_frame": 27,
+  "psnr_y": 45.751,
+  "worst_error_frame": 104
+}

@@ -1,0 +1,37 @@
+{
+  "legs_on_metal_106": 4,
+  "upper_lower_teeth": 68,
+  "long_teeth": 0,
+  "full_body_teeth": 50,
+  "internal_cusps": 34,
+  "bridge_hidden": true,
+  "spray_events": 8,
+  "frame80_grip_mm": [
+    [
+      0.47,
+      29.32
+    ],
+    [
+      0.42,
+      28.52
+    ],
+    [
+      0.09,
+      21.59
+    ],
+    [
+      0.32,
+      17.94
+    ],
+    [
+      0.55,
+      -0.53
+    ],
+    [
+      3.25,
+      32.23
+    ]
+  ],
+  "min_release_gap_mm": 0.29,
+  "frame90_gap_mm": 80.44
+}

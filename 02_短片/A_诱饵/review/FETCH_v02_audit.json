@@ -1,0 +1,22 @@
+{
+  "file": "FETCH_v02.blend",
+  "frame": 106,
+  "fps": 24,
+  "objects": 1203,
+  "size": [
+    540,
+    960
+  ],
+  "spp": 6,
+  "textures": [
+    "05_四肢着地.png",
+    "03_手套与声饵.png",
+    "06_上颌短齿.png"
+  ],
+  "missing": [],
+  "upper_fangs": 0,
+  "lower_fangs": 2,
+  "close_tusks": 2,
+  "camera": "POV",
+  "keyframe_count": 240
+}
