@@ -1,0 +1,51 @@
+# Bootstrap imaging pipeline from the local series' verified mastering scripts.
+from pathlib import Path
+f=Path('src/render.py')
+t=f.read_text(encoding='utf-8-sig').replace('parents[2]','parents[1]').replace("default='106,80,220'","default='1-174,211-234'")
+a=t.index('if args.tune:');b=t.index('ff=[]',a)
+t=t[:a]+"""assert Path(D.filepath).stem.startswith('KEEP_IT_ON')
+"""+t[b:]
+t=t.replace("p.add_argument('--save',action='store_true')\n","").replace("p.add_argument('--tune',action='store_true')\n","")
+t=t.replace("ff=list(dict.fromkeys(ff))","ff=[i for i in dict.fromkeys(ff) if not 175<=i<=210]").replace('69<=f<=94 or 97<=f<=118 or 205<=f<=234','16<=f<=32 or 132<=f<=145 or 211<=f<=234')
+t=t.replace('tmp.stat().st_size<65536','tmp.stat().st_size<12000')
+f.write_text(t,encoding='utf8')
+f=Path('src/post/view.py');s=f.read_text(encoding='utf-8-sig').replace('FETCH_OCIO','KEEP_OCIO')
+f.write_text(s[:s.index('if __name__')],encoding='utf8')
+f=Path('src/post/finish.py')
+s=f.read_text(encoding='utf-8-sig')
+s='"""KEEP IT ON. 16-bit, scene-linear highlight diffusion, show look and film-out."""\n'+s[s.index('import argparse'):]
+s=s[:s.index('W,H=')]+'''TAKE=os.environ.get('KEEP_TAKE','KEEP_4K')
+assert TAKE.isidentifier()
+W=int(os.environ.get('KEEP_WIDTH','2160'));H=W*16//9
+assert W%9==0
+NEG=Path("work/render")/TAKE
+DEST=NEG.parent/(TAKE+"_stage")
+REF=Path('review')/TAKE
+def dark(i):return i>234 or 175<=i<=210
+REV=hashlib.sha256(Path(__file__).read_bytes()+Path(__file__).with_name('view.py').read_bytes()+f"{TAKE}_{W}".encode()).hexdigest()
+'''+s[s.index('def smooth'):s.index('def tracer')]+s[s.index('class Lens:'):]
+s=s[:s.index('        tracer(e,f)')]+s[s.index('        e[...,2]'):]
+s=s.replace('develop(add_scatter(src))','develop(add_scatter(src),.424 if f<211 else .48)').replace('s,4.1','s,4.1')
+s=s.replace("sigmaX=s,","sigmaX=max(.43,s*W/2160.),")
+s=s.replace('1.182-.151*close','1.136-.071*close').replace('g*=1.043','g*=1.024').replace('1.077','1.047').replace('e+=.196','e+=.199').replace('e*=.989','e*=.991').replace('e+=.007','e+=.003')
+s=s.replace('y*.014+.00235,.0022,.0072','y*.0115+.00189,.0018,.0066')
+s=s.replace("if i>234:return 'black'","if dark(i):return 'black'").replace('if ready and f<=234','if ready and not dark(f)').replace('if f>234:pic','if dark(f):pic')
+s=s.replace("e=develop(add_scatter(src),.424 if f<211 else .48)","""e=develop(add_scatter(src),.424 if f<211 else .48)
+        # Slight increase in the brighter half of the iris. Keep shadow detail on the glove.
+        y0=cv.transform(e,np.array([[.25,.65,.1]],dtype='float32'))
+        black=np.maximum(0.,.35-y0)*np.minimum(1.,y0*4.4)
+        e+=black[...,None]*np.array([.059,.069,.083],np.float32)
+        del black,y0""")
+f.write_text(s,encoding='utf8')
+f=Path('src/post/conform.py');s=f.read_text(encoding='utf-8-sig')
+s=s.replace('edit/master01/FETCH_film_mix.wav','edit/KEEP_IT_ON.wav').replace('edit/master01/candidates','edit/checks').replace('FETCH_','KEEP_IT_ON_')
+s=s.replace('from finish import ROOT','from finish import W,H,TAKE,dark,ROOT')
+s=s.replace('assert len(set(table[:234]))==234 and len(set(table[234:]))==1 and table[-1] not in table[:234]',"""lit=[x for k,x in enumerate(table,1) if not dark(k)]
+    unlit=[x for k,x in enumerate(table,1) if dark(k)]
+    assert len(set(lit))==198 and len(set(unlit))==1 and unlit[0] not in lit""")
+s=s.replace('def sha(p):',"""if W<2160:
+    OUT=Path('样片')
+    SPECS={'preview':dict(file=f'KEEP_IT_ON_{TAKE}.mp4',width=W,height=H,pixel='yuv420p',codec='h264',sound='aac',rate='14M',buf='20M',level='4.1',crf='13')}
+def sha(p):""")
+f.write_text(s,encoding='utf8')
+

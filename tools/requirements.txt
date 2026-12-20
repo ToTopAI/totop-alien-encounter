@@ -1,0 +1,9 @@
+# Python 3.12.10 package versions used for finishing and review
+numpy==2.5.3
+opencv-python-headless==5.0.0.93
+opencolorio==2.6.0
+OpenEXR==3.5.5
+scipy==1.18.1
+soundfile==0.14.0
+av==19.0.2
+Pillow==12.3.0

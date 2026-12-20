@@ -1,0 +1,439 @@
+{
+  "films": {
+    "tag": "v1.0.0",
+    "files": [
+      {
+        "name": "FETCH_1080x1920.mp4",
+        "film": "FETCH",
+        "sha256": "0462b725b97073b7f54de1d8318c8cf31c20a44d3ccccf8f279b7319df9e35ac",
+        "bytes": 38047669,
+        "path": "02_短片/A_诱饵/master/FETCH_1080x1920.mp4"
+      },
+      {
+        "name": "FETCH_4K.mp4",
+        "film": "FETCH",
+        "sha256": "1afb567715d9a649281da6e0c36921193f86ec45e09a85b3081bdec95f74ba0a",
+        "bytes": 165569617,
+        "path": "02_短片/A_诱饵/master/FETCH_4K.mp4"
+      },
+      {
+        "name": "FETCH_4K_ProRes422HQ.mov",
+        "film": "FETCH",
+        "sha256": "4eb6e0a88c3812337c3111388c51aa542a7b2ed6ce1b7ef62e6c8e75bca3e2cf",
+        "bytes": 909233855,
+        "path": "02_短片/A_诱饵/master/FETCH_4K_ProRes422HQ.mov"
+      },
+      {
+        "name": "KEEP_IT_ON_1080x1920.mp4",
+        "film": "KEEP_IT_ON",
+        "sha256": "f58fa6980a857a7270d3c0cad37da9defe3caffd4fc1c65a5537d4a0fdffc8ed",
+        "bytes": 20047584,
+        "path": "02_短片/D_灯别灭/master/KEEP_IT_ON_1080x1920.mp4"
+      },
+      {
+        "name": "KEEP_IT_ON_4K.mp4",
+        "film": "KEEP_IT_ON",
+        "sha256": "2b706d4ffce9341b08a48da26106c729476e05053688bf244680910ecde9ded3",
+        "bytes": 71986507,
+        "path": "02_短片/D_灯别灭/master/KEEP_IT_ON_4K.mp4"
+      },
+      {
+        "name": "KEEP_IT_ON_4K_ProRes422HQ.mov",
+        "film": "KEEP_IT_ON",
+        "sha256": "b5bd9b5b6bc17c03a313db0a7d5223018e763e19785fb583af50d36b2c59242e",
+        "bytes": 685688946,
+        "path": "02_短片/D_灯别灭/master/KEEP_IT_ON_4K_ProRes422HQ.mov"
+      }
+    ]
+  },
+  "frames": {
+    "tag": "frames-v1",
+    "files": [
+      {
+        "name": "FETCH_EXR_0001-0012.zip",
+        "film": "FETCH",
+        "sha256": "64b16af6ca8d85f7f16cc853ae0eb70c9ab73c27a25ea70516a894fe64701739",
+        "bytes": 303111128,
+        "first": 1,
+        "last": 12
+      },
+      {
+        "name": "FETCH_EXR_0013-0024.zip",
+        "film": "FETCH",
+        "sha256": "52e67de99d6096ad603ca87a484a96a77851fa9d06717c4e0a3f3c56f7a24ed9",
+        "bytes": 306849303,
+        "first": 13,
+        "last": 24
+      },
+      {
+        "name": "FETCH_EXR_0025-0036.zip",
+        "film": "FETCH",
+        "sha256": "226a5edaed5ff4a9f0d02c5baa263dc0d1edab8b0693dd4e408e9544a20d1522",
+        "bytes": 297237727,
+        "first": 25,
+        "last": 36
+      },
+      {
+        "name": "FETCH_EXR_0037-0048.zip",
+        "film": "FETCH",
+        "sha256": "ae02f040a52f46ee9f2e65be7c63447f3f15d135a3a1359b1fbc0ac78fffa188",
+        "bytes": 304928155,
+        "first": 37,
+        "last": 48
+      },
+      {
+        "name": "FETCH_EXR_0049-0060.zip",
+        "film": "FETCH",
+        "sha256": "0e776ea6b29be0c7d72e699094d41cc1a1048e536b22cbe84aea4522d7ab6f29",
+        "bytes": 295906721,
+        "first": 49,
+        "last": 60
+      },
+      {
+        "name": "FETCH_EXR_0061-0072.zip",
+        "film": "FETCH",
+        "sha256": "9ff2882970402a5b9742ab7c44b6768b51b8ac62e46501e555de66be1125a05c",
+        "bytes": 283033892,
+        "first": 61,
+        "last": 72
+      },
+      {
+        "name": "FETCH_EXR_0073-0084.zip",
+        "film": "FETCH",
+        "sha256": "57ce0792310b216eb79d5327f2f233ef066a877bd8c6a6d3c6e087043e9fb996",
+        "bytes": 299763072,
+        "first": 73,
+        "last": 84
+      },
+      {
+        "name": "FETCH_EXR_0085-0096.zip",
+        "film": "FETCH",
+        "sha256": "143d38dad9320ba9eebc0d9e775bc09ef4b98b1f88ec7f1a1176713780f65b3e",
+        "bytes": 292609423,
+        "first": 85,
+        "last": 96
+      },
+      {
+        "name": "FETCH_EXR_0097-0108.zip",
+        "film": "FETCH",
+        "sha256": "5bf51ad714deee5c67a5a1a953366c053d1d809d7defa0cbe50d5eb1df45e786",
+        "bytes": 306133122,
+        "first": 97,
+        "last": 108
+      },
+      {
+        "name": "FETCH_EXR_0109-0120.zip",
+        "film": "FETCH",
+        "sha256": "d927d6ff7b33c770a71226c577ad0c1dea167c6ea7d8868cceb0b935cadb1d91",
+        "bytes": 305724875,
+        "first": 109,
+        "last": 120
+      },
+      {
+        "name": "FETCH_EXR_0121-0132.zip",
+        "film": "FETCH",
+        "sha256": "e0aa314b9aa3ac20862f5f70f5481827e596a1c30c859ca949ac2593f5b4ffc9",
+        "bytes": 312603064,
+        "first": 121,
+        "last": 132
+      },
+      {
+        "name": "FETCH_EXR_0133-0144.zip",
+        "film": "FETCH",
+        "sha256": "eb95f20393375ae7b2c84e6ef8da22e8c876b9a0f2a914d653d99ea0d2323dbf",
+        "bytes": 319315528,
+        "first": 133,
+        "last": 144
+      },
+      {
+        "name": "FETCH_EXR_0145-0156.zip",
+        "film": "FETCH",
+        "sha256": "1b5b491642b112fc95fa22456991b831916c4756ee21f0f1b1d7cd07a9d2b427",
+        "bytes": 285728642,
+        "first": 145,
+        "last": 156
+      },
+      {
+        "name": "FETCH_EXR_0157-0168.zip",
+        "film": "FETCH",
+        "sha256": "4815d6e34d08ac1f0b70c80e83b576f5ee691353f56a1012720763c80f447d0a",
+        "bytes": 281322389,
+        "first": 157,
+        "last": 168
+      },
+      {
+        "name": "FETCH_EXR_0169-0180.zip",
+        "film": "FETCH",
+        "sha256": "2dcb6a7928c50b8534d16926684b23c9e824aef1437cf2725ce8c98872ddbdb3",
+        "bytes": 301217599,
+        "first": 169,
+        "last": 180
+      },
+      {
+        "name": "FETCH_EXR_0181-0192.zip",
+        "film": "FETCH",
+        "sha256": "9bfd7ab4bfdf09de1f63f80abc6b65320010c5045874703284e2c4c8933f91ff",
+        "bytes": 306613448,
+        "first": 181,
+        "last": 192
+      },
+      {
+        "name": "FETCH_EXR_0193-0204.zip",
+        "film": "FETCH",
+        "sha256": "b44fcf08d3fc78bd4aa0dc5bc22ad91cfc6a3c831e89f3b3b71b9f3b509be7b5",
+        "bytes": 287526331,
+        "first": 193,
+        "last": 204
+      },
+      {
+        "name": "FETCH_EXR_0205-0216.zip",
+        "film": "FETCH",
+        "sha256": "5799bc14cb8fa60196efca085b0688efc26642f6a194ab01e2e8b585e2a723b6",
+        "bytes": 305222665,
+        "first": 205,
+        "last": 216
+      },
+      {
+        "name": "FETCH_EXR_0217-0228.zip",
+        "film": "FETCH",
+        "sha256": "87f6c10d235b64999b2695833dff5a593e43ea1662bdc912a6aeb61433bc9fef",
+        "bytes": 358154312,
+        "first": 217,
+        "last": 228
+      },
+      {
+        "name": "FETCH_EXR_0229-0234.zip",
+        "film": "FETCH",
+        "sha256": "0f7856dcd7d72e5d706f084996e8e14b09d0f621e0ada68ee255b8f30657e7d3",
+        "bytes": 181161415,
+        "first": 229,
+        "last": 234
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0001-0012.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "e6d67d3d3d9aa047c9e4b5f96797ab3161dfc8083c12cd5da5569b6bc483c74e",
+        "bytes": 306624527,
+        "first": 1,
+        "last": 12
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0013-0024.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "f91bd892b644cb30f5d179264246640d728d0278effb026a9a092df4fca829b2",
+        "bytes": 305978251,
+        "first": 13,
+        "last": 24
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0025-0036.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "9a6e68cda0c2f28ff0dd8e43c97a411cad532b15191c80c50a57a62758cd77d6",
+        "bytes": 320032628,
+        "first": 25,
+        "last": 36
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0037-0048.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "91a054696c5ac0ca7683c9e543b94820e7b2ce8cafa0c14f689adeff7476950f",
+        "bytes": 310866572,
+        "first": 37,
+        "last": 48
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0049-0060.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "07d979bdf72f38a7e2833c3b112c1349994ee2bf7e8599bcd3bb21f43051f778",
+        "bytes": 322652721,
+        "first": 49,
+        "last": 60
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0061-0072.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "e24f0b1abb0c693fc923bb39ebdc3b35f108360ad75eea9ca9ec9051adbf54c6",
+        "bytes": 312429367,
+        "first": 61,
+        "last": 72
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0073-0084.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "0df09fb39c0e079580651e6e35f7ae11cb2c643940ebc255b58fea9d60252c89",
+        "bytes": 298738331,
+        "first": 73,
+        "last": 84
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0085-0096.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "93ea29c1379b7c63fc2002ec3d5422c00c34b9d16994f2b1505e3e54e09a876a",
+        "bytes": 295569810,
+        "first": 85,
+        "last": 96
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0097-0108.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "539382bc7a4f52a444ce2f30dfe5736a15550c3e7dd3fc31f1d05fb06fae698d",
+        "bytes": 309293710,
+        "first": 97,
+        "last": 108
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0109-0120.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "dfa4c104f816d4fae386ca575770d2b3afc4ebcba2c10f24bd2a9f1ad2854ba9",
+        "bytes": 328839380,
+        "first": 109,
+        "last": 120
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0121-0132.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "7aeadba26281510aae882ac83c8910d4449d26bbac378cdd1a8f45e5aeebbd2e",
+        "bytes": 308896337,
+        "first": 121,
+        "last": 132
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0133-0144.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "59b54bef388ecbd6f5ec1ede406bc007e517f7ea5723b3df221f5772d26006dc",
+        "bytes": 302803095,
+        "first": 133,
+        "last": 144
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0145-0156.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "fa3af14f58b2a2b64c7a743450fe723af3414161e5206979d4508feccdad8135",
+        "bytes": 287239087,
+        "first": 145,
+        "last": 156
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0157-0168.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "b6f5c3ea051cd818059bbcc43af0c6c4ca94508a482bed9eb698c8d8c89aa5ef",
+        "bytes": 302984980,
+        "first": 157,
+        "last": 168
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0169-0174.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "266b456ccc80fe56d032cde1a8d7bcb530abd71b6313c8d2054a9f8bcd993492",
+        "bytes": 161079268,
+        "first": 169,
+        "last": 174
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0211-0222.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "ba5b43a100e41f72f252a70669cd7e7625188378cc6f5c8a323e3fb9ab1b2630",
+        "bytes": 353537395,
+        "first": 211,
+        "last": 222
+      },
+      {
+        "name": "KEEP_IT_ON_EXR_0223-0234.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "3307c0e947496c362fea8b6a2a5c4f20d0e55021ea6b3b307a84eef7cffa3cc4",
+        "bytes": 343324666,
+        "first": 223,
+        "last": 234
+      }
+    ]
+  },
+  "studies": {
+    "tag": "studies-v1",
+    "files": [
+      {
+        "name": "FETCH_Previews_01.zip",
+        "film": "FETCH",
+        "sha256": "e25522989bba26d2ba48803c1de070e6023d8d66d3645b9d721095caa4b8573e",
+        "bytes": 344645323
+      },
+      {
+        "name": "FETCH_Previews_02.zip",
+        "film": "FETCH",
+        "sha256": "aba4e2e9b5d7ecf8db4c2a1b5f9e6eade553469a5855d377943635488e120ee0",
+        "bytes": 344644944
+      },
+      {
+        "name": "FETCH_Previews_03.zip",
+        "film": "FETCH",
+        "sha256": "0c6aae0977e26f3929e745b386d4175a6b85d6980f2948daebb62cc61377ce48",
+        "bytes": 345897096
+      },
+      {
+        "name": "FETCH_Previews_04.zip",
+        "film": "FETCH",
+        "sha256": "4170e1df780812187d922377e440bcdea1360bbf412069380397cd2f5b14b85d",
+        "bytes": 87378469
+      },
+      {
+        "name": "FETCH_Tests_01.zip",
+        "film": "FETCH",
+        "sha256": "4d5b784c38500b7bd65b197ee07893b9075f40609233188103274dd80504457c",
+        "bytes": 333860787
+      },
+      {
+        "name": "FETCH_Tests_02.zip",
+        "film": "FETCH",
+        "sha256": "146415bd8326408731f8b822032c7d86fc7cd279bab964f653ef57e3f5b4942c",
+        "bytes": 341579075
+      },
+      {
+        "name": "FETCH_Tests_03.zip",
+        "film": "FETCH",
+        "sha256": "ef14168e65df69a2c99de5e2050531b42ac570710655c0deca81b33d9c157857",
+        "bytes": 76543037
+      },
+      {
+        "name": "FETCH_Review_01.zip",
+        "film": "FETCH",
+        "sha256": "5fcaab5a44846c19ba97b5e21fa2c948fdd6787ce047f57607ba04f26587d9e2",
+        "bytes": 22178986
+      },
+      {
+        "name": "FETCH_EncodingTests.zip",
+        "film": "FETCH",
+        "sha256": "f79b12715ef6884e4c7da24e8060d47ec1168951a7de54de98365cf03ea492c5",
+        "bytes": 62963689
+      },
+      {
+        "name": "KEEP_IT_ON_Previews_01.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "7c03d616a76be0818c21c0c13868d4a596b781736147dddc2b1bb0da00cf1f12",
+        "bytes": 256801422
+      },
+      {
+        "name": "KEEP_IT_ON_Tests_01.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "9170eae90c016835125e72f5106975782ac5750702f2fd404d8baa4fd1ae7054",
+        "bytes": 344236465
+      },
+      {
+        "name": "KEEP_IT_ON_Tests_02.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "e758928f1db92953d38ca26844466f61533d87b4c24bed8595af77d83a78157b",
+        "bytes": 116794409
+      },
+      {
+        "name": "KEEP_IT_ON_Review_01.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "e4202fe4add41b1a236b9c04c4134e120f86ced95ca38caf3f60397a63296e57",
+        "bytes": 43272890
+      },
+      {
+        "name": "KEEP_IT_ON_EncodingTests.zip",
+        "film": "KEEP_IT_ON",
+        "sha256": "b83b37615887ac934fb2c46464b873e941adbe3932b91e3e7c0f51b5f551679e",
+        "bytes": 22617735
+      }
+    ]
+  }
+}
